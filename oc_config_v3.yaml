@@ -1,7 +1,7 @@
 [custom]
 ruleset=🗂️ OneDrive,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/OneDrive.list
 ruleset=💻 Microsoft,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Microsoft.list
-ruleset=🍎 Apple,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Apple.list
+ruleset=🍎 Apple,https://raw.githubusercontent.com/bk1d/oc_config/refs/heads/main/Apple.list
 ruleset=📲 Telegram,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Telegram.list
 ruleset=📲 Discord,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Discord.list
 ruleset=📲 Line,https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Line.list
